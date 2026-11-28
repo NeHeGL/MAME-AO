@@ -1,7 +1,7 @@
 # mame-ao
 Easiest way to use MAME & HBMAME. Automatic download and setup of all files from GitHub, BitTorrent, and archive.org on the fly.
 
-**Enhanced Fork** - This is a fork of [Sam Ludlow's MAME-AO](https://github.com/sam-ludlow/mame-ao), kept in sync with his upstream releases, with a small set of additional console-only features on top:
+**Enhanced Fork** - This is a fork of [Sam Ludlow's MAME-AO](https://github.com/sam-ludlow/mame-ao), versioned and released independently of upstream, with a small set of additional console-only features on top. Releases ship the x64 `mame-ao.exe` with the DLLs it needs, this README and `app_image.jpg`:
 - 🎨 **Colorized Console Output** - ANSI color-coded startup banner and console output
 - 📖 **Built-in Help System** - `.help` command with a comprehensive, color-coded command reference
 - ⚡ **Enhanced Asset Commands** - `.place` to download & place assets for one machine/software, `.update` to download & place all missing assets plus artwork/samples in one shot
@@ -460,6 +460,12 @@ See information on the Archive.org Items in use by MAME-AO by going to the About
 ![MAME-AO About - Archive.org Items](https://raw.githubusercontent.com/sam-ludlow/mame-ao/main/images/mame-ao-about-archive-org-items.png)
 
 You can run `Source Exists` reports to see if the items are missing anything.
+
+## Building from source
+
+Run **`build.bat`** (double-click it, or run it from a command prompt in this folder). It needs Visual Studio 2022 or its Build Tools (.NET desktop build tools, .NET Framework 4.8); it restores the NuGet packages, builds the x64 Release and puts `mame-ao.exe` and the DLLs it needs in `dist\`.
+
+Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build.bat`, then publishes `mame-ao-vX.Y.Z-windows-x64.zip` holding the program, `README.md` and `app_image.jpg`.
 
 ## Credits
 

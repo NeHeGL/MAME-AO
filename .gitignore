@@ -359,3 +359,6 @@ _TEMP/
 _STORE/
 _STORE_DISK/
 mame/
+
+# build.bat output (the runnable release folder)
+dist/
