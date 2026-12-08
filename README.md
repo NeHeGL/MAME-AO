@@ -555,3 +555,9 @@ https://github.com/alanmcgovern/monotorrent
 Image hosting
 
 https://data.spludlow.co.uk/
+
+## Support
+
+If you find this project useful, you can support my work on [Ko-fi](https://ko-fi.com/nehegl).
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/nehegl)
