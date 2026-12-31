@@ -23,7 +23,7 @@ env:
   APP_FILES: 'dist\*'
 
 jobs:
-  win-release:
+  windows-release:
     runs-on: windows-latest
     steps:
       - name: Checkout
