@@ -1,23 +1,8 @@
 # mame-ao
 
-## Easy setup (from the source code)
+## Setup (from the source code)
 
-Download the source (**Code**, then **Download ZIP**) and unzip it. Then:
-
-- **Windows:** double-click `setup.bat`.
-
-A small window offers **Start app**, **Build single program** and **Add shortcuts**. It installs what is needed, and asks before installing Python or other tools.
-The menu itself runs on Python; if you only want to build, you can run the build script directly instead.
-Easiest way to use MAME & HBMAME. Automatic download and setup of all files from GitHub, BitTorrent, and archive.org on the fly.
-
-**Enhanced Fork** - This is a fork of [Sam Ludlow's MAME-AO](https://github.com/sam-ludlow/mame-ao), versioned and released independently of upstream, with a small set of additional console-only features on top. Releases ship the x64 `mame-ao.exe` with the DLLs it needs, this README, `LICENSE` and `app_image.jpg`:
-- 🎨 **Colorized Console Output** - ANSI color-coded startup banner and console output
-- 📖 **Built-in Help System** - `.help` command with a comprehensive, color-coded command reference
-- ⚡ **Enhanced Asset Commands** - `.place` to download & place assets for one machine/software, `.update` to download & place all missing assets plus artwork/samples in one shot
-
-This fork previously carried its own customized web UI (grid/panel view, column sorting, arrow-key navigation). That's been dropped in favor of upstream's own web UI, which now covers the same ground (grid/list view toggle, ascending/descending sorting) - no need to maintain a separate one.
-
-![MAME-AO UI](https://raw.githubusercontent.com/sam-ludlow/mame-ao/main/images/mame-ao-ui.png)
+Run `setup.bat` (Windows). It prepares everything the first time, **builds the .exe** and can start it.
 
 ## Installation & Usage
 - create an empty directory e.g. `C:\MameAO`
@@ -469,12 +454,6 @@ See information on the Archive.org Items in use by MAME-AO by going to the About
 ![MAME-AO About - Archive.org Items](https://raw.githubusercontent.com/sam-ludlow/mame-ao/main/images/mame-ao-about-archive-org-items.png)
 
 You can run `Source Exists` reports to see if the items are missing anything.
-
-## Building from source
-
-Run **`build_windows.bat`** (double-click it, or run it from a command prompt in this folder). It needs Visual Studio 2022 or its Build Tools (.NET desktop build tools, .NET Framework 4.8); it restores the NuGet packages, builds the x64 Release and puts `mame-ao.exe` and the DLLs it needs in `dist\`.
-
-Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build_windows.bat`, then publishes `mame-ao-vX.Y.Z-windows-x64.zip` holding the program, `README.md`, `LICENSE` and `app_image.jpg`.
 
 ## Credits
 
