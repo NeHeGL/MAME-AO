@@ -10,6 +10,12 @@ This fork previously carried its own customized web UI (grid/panel view, column 
 
 ![MAME-AO UI](https://raw.githubusercontent.com/sam-ludlow/mame-ao/main/images/mame-ao-ui.png)
 
+## What's New
+
+### v1.175
+
+- The Windows build script is now `build_windows.bat` (was `build.bat`). No changes to the program itself.
+
 ## Installation & Usage
 - create an empty directory e.g. `C:\MameAO`
 - download latest release ZIP from https://github.com/NeHeGL/mame-ao/releases/latest
