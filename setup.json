@@ -1,0 +1,16 @@
+{
+  "name": "MAME-AO",
+  "modes": [
+    {
+      "key": "app",
+      "label": "Start app",
+      "program": true
+    }
+  ],
+  "build": {
+    "win": "build_windows.bat"
+  },
+  "program": {
+    "win": "dist/mame-ao.exe"
+  }
+}

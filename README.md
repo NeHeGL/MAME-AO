@@ -1,4 +1,13 @@
 # mame-ao
+
+## Easy setup (from the source code)
+
+Download the source (**Code**, then **Download ZIP**) and unzip it. Then:
+
+- **Windows:** double-click `setup.bat`.
+
+A small window offers **Start app**, **Build single program** and **Add shortcuts**. It installs what is needed, and asks before installing Python or other tools.
+The menu itself runs on Python; if you only want to build, you can run the build script directly instead.
 Easiest way to use MAME & HBMAME. Automatic download and setup of all files from GitHub, BitTorrent, and archive.org on the fly.
 
 **Enhanced Fork** - This is a fork of [Sam Ludlow's MAME-AO](https://github.com/sam-ludlow/mame-ao), versioned and released independently of upstream, with a small set of additional console-only features on top. Releases ship the x64 `mame-ao.exe` with the DLLs it needs, this README, `LICENSE` and `app_image.jpg`:
