@@ -360,5 +360,5 @@ _STORE/
 _STORE_DISK/
 mame/
 
-# build.bat output (the runnable release folder)
+# build_windows.bat output (the runnable release folder)
 dist/

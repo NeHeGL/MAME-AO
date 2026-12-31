@@ -1,5 +1,5 @@
 @echo off
-rem build.bat - builds the Release (x64) version of MAME-AO into dist\ : mame-ao.exe plus the DLLs it needs.
+rem build_windows.bat - builds the Release (x64) version of MAME-AO into dist\ : mame-ao.exe plus the DLLs it needs.
 rem Needs Visual Studio 2022 or its Build Tools (offers to install them with winget). The .NET Framework 4.8 reference
 rem assemblies come from NuGet, so no Developer Pack is needed.
 rem The GitHub "Release" workflow runs this same script, then zips dist\ with README.md and app_image.jpg.
